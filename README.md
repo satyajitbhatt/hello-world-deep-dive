@@ -39,11 +39,12 @@ This generates:
 Run:
   javap -c HelloWorld.class
 
-* You will see something like:
-    getstatic     #2  // Field java/lang/System.out:Ljava/io/PrintStream;
-    ldc           #3  // String Hello, World!
-    invokevirtual #4  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
-    return
+You will see something like:
+```
+getstatic     #2  // Field java/lang/System.out:Ljava/io/PrintStream;
+ldc           #3  // String Hello, World!
+invokevirtual #4  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+```
 
 Let’s decode this.
 
@@ -142,7 +143,7 @@ HelloWorld.java
    ↓
 javac
    ↓
-Main.class (Bytecode)
+HelloWorld.class (Bytecode)
    ↓
 JVM ClassLoader
    ↓
